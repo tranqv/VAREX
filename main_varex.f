@@ -24,20 +24,20 @@
 !           ifort  -O3 main_varex.f -o a.exe 
 !           ifort  -O3 -xHost  main_varex.f -o a.exe 
 ! 
-!        Then, we should have the executable program "a.exe".
+!        Then, we should have "a.exe" the executable program.
 ! 
 !     2. To read its usage, run the command 
 ! 
 !        ./a.exe 
 ! 
-!     3. To execute the program, for examples:
+!     3. To execute the program, run, e.g.:
 ! 
 !        ./a.exe m=0 nmax=15 ivf=0 eps1=4.5 eps2=4.5 d=0.7 eps=15.3 mur=0.2
 !        ./a.exe m=1 nmax=15 ivf=0 eps1=4.5 eps2=4.5 d=0.7 eps=15.3 mur=0.2
 !        ./a.exe m=0 nmax=15 ivf=1 eps1=4.5 eps2=4.5 d=0.7 eps=15.3 mur=0.2
 !        ./a.exe m=1 nmax=15 ivf=1 eps1=4.5 eps2=4.5 d=0.7 eps=15.3 mur=0.2
 !       
-!     +  Explaining the following command (basic mode):
+!     +  We explain arguments in the following command (basic mode):
 !       
 !        ./a.exe ivf=0 m=0 nmax=11 eps1=3.8 eps2=1.0 d=0.646 eps=16.8 mur=0.35 
 ! 
@@ -55,7 +55,7 @@
 !        mur=0.35       to define the exciton reduced mass, i.e.: 
 !                       mu_r = mur * m_0, where mur is dimensionless quantity.
 ! 
-!     +  Explaining more options (advanced mode): 
+!     +  We explain more options (advanced mode), as follows: 
 !        
 !        flag_dnm=T     to compare Dnm obtained from two methods
 !        flag_ortho=T   to check <Rnm Rnm> for various lambda
@@ -70,14 +70,18 @@
 !                       By default, cname='varex'. 
 !     +  Full list of options can be found in the subroutine read_arg. 
 ! 
-!     For ivf=0, m=0, the default case name of output filename 
+!     For ivf=0 and m=0, the default case name and output filename 
 !     are given by
 !        cname='varex'
 !     and 
 !        varex_output_v0_m0.txt 
-!     respectively, where "v0", "m0" stand for the settings:
-!        ivf = 0 (the potential function is V=V_eh), and  
-!        m = 0.
+!     respectively, where "v0" and "m0" stand for the setting:
+!     +  ivf = 0 (the potential function is V=V_eh), and  
+!     +  m = 0 (for m+1 <= n <= nmax).
+! 
+!     We can define cname by, e.g., cname='my_case', in the 
+!     command line running this propgram. Then the output file
+!     name will be changed accordingly, e.g., "my_case_output_v0_m0.txt".   
 !-----
       program main_varex
       use iso_fortran_env, only: 
