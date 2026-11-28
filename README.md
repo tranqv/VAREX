@@ -1,10 +1,22 @@
 ```text
 VARIATIONAL RYDBERG EXCITON MODEL (VAREX) CODES
 
-Compile: gfortran -O3 main_varex.f  -o a.exe
- 
-Example:
- 
+This code performs all numerical calculations for the paper:
+
+       Variational Approach to Model for Rydberg Excitons
+       in Atomically Thin Semiconductors
+    by 
+       Hoang Ngoc Cam, Tran Vu Dong, Tran Quoc Viet, 
+       Nguyen Quang Hung, and Vladimir A. Osipov.
+
+
+Compile:
+    gfortran -O3 main_varex.f  -o a.exe
+
+Usage:
+   ./a.exe
+
+Run:
    ./a.exe ivf=0 m=0 nmax=11 eps1=3.8 eps2=1.0 d=0.646 eps=16.8 mur=0.35
    
 Herein 
