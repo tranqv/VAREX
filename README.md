@@ -1,7 +1,7 @@
 ```text
 VARIATIONAL RYDBERG EXCITON MODEL (VAREX) CODES
 
-This code performs all numerical calculations for the paper:
+This code performs numerical calculations for the paper:
 
        Variational Approach to Model for Rydberg Excitons
        in Atomically Thin Semiconductors
